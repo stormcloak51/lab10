@@ -9,4 +9,4 @@ def filter_errors(filename: str) -> None:
         print(f"Файл {filename} не найден!")
 
 
-filter_errors("example.txt")
+filter_errors("example1.log")

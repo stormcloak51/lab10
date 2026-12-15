@@ -1,0 +1,7 @@
+https://github.com/stormcloak51/lab10
+http://example.com/about
+https://docs.python.org/3/library/csv.html
+https://github.com/torvalds/linux
+http://example.com/contact?id=5
+https://en.cppreference.com/w/cpp/io/basic_ifstream
+https://docs.python.org/3/library/re.html
